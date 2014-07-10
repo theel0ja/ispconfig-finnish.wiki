@@ -1,1 +1,1 @@
-(C) Devellorr 2014
+(C) Minä 2014

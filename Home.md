@@ -1,5 +1,7 @@
 Welcome to ISPconfig Codes-wiki!
 
+Tervetuloa ISPconfig koodeja-projektin wikiin!
+
 # Pages in English
 [How to install Finnish translation](https://github.com/Devellorr/ispconfig/wiki/How-to-install-ISPConfig-Translation-(finnish-translation))
 

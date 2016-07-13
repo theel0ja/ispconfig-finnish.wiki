@@ -1,3 +1,8 @@
-Ensin yhdistä palvelimesi "root"-käyttäjään SSH-yhteydellä.
+Avaa palvelimesi terminaali (tai käytä SSH-yhteyttä)
 
-Mene oikeaan hakemistoon komennolla "cd /usr/local/ispconfig/interface/lib/lang/", ja lataa uusin käännöstiedosto komennolla "wget https://raw.githubusercontent.com/theel0ja/ispconfig/master/finnish-translation" ja nimeä se oikean nimiseksi komennolla "cp finnish-translation fi.lng" ja poista väliaikaistiedosto komennolla "rm finnish-translation"
+Sitten käytä näitä komentoja:
+
+bq. user@yourserver:~$ cd /usr/local/ispconfig/interface/lib/lang/
+user@yourserver:~$ wget http://raw.githubusercontent.com/theel0ja/ispconfig/master/finnish-translation
+user@yourserver:~$ cp finnish-translation.txt fi.lng
+user@yourserver:~$ rm finnish-translation.txt

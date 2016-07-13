@@ -1,9 +1,7 @@
-Welcome to ISPconfig Codes-wiki!
+Welcome to theel0ja/ispconfig wiki!
 
-Tervetuloa ISPconfig koodeja-projektin wikiin!
+#English
+[How to install Finnish translation](https://github.com/theel0ja/ispconfig/wiki/How-to-install-ISPConfig-Finnish-translation)
 
-# Pages in English
-[How to install Finnish translation](https://github.com/Devellorr/ispconfig/wiki/How-to-install-ISPConfig-Translation-(finnish-translation))
-
-#Sivut suomeksi
-[Kuinka asentaa suomenkielinen käännös ISPconfigiin](https://github.com/Devellorr/ispconfig/wiki/Kuinka-asentaa-suomenkielinen-k%C3%A4%C3%A4nn%C3%B6s-ISPconfigiin)
+#Finnish
+[Kuinka asentaa suomenkielinen käännös](https://github.com/theel0ja/ispconfig/wiki/Kuinka-asentaa-suomenkielinen-k%C3%A4%C3%A4nn%C3%B6s-ISPconfigiin)
